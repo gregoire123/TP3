@@ -607,3 +607,7 @@ audio::-webkit-media-controls-time-remaining-display {
     height: 36px;
   }
 }
+
+.acet{
+  border-radius: 10%;
+}

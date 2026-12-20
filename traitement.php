@@ -23,6 +23,7 @@ $preference = htmlspecialchars(trim($_POST["preference"] ?? ""), ENT_QUOTES, "UT
           <li><a href="index.html">Accueil</a></li>
           <li><a href="CV.html">CV</a></li>
           <li><a href="present.html">Présentation vidéo</a></li>
+          <li><a href="movie.html">Favourite movie</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>

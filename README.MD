@@ -12,4 +12,4 @@
 
 **Reste à ajouter:**
 * Video présentation IUT
-* Image cliquable
+

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="500" viewBox="0 0 375 500">
+  <title>Pompe ancienne stylisée</title>
+  <rect width="375" height="500" fill="#fff"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tuyau souple -->
+    <path d="M0 439 C24 428 43 405 58 376 C69 355 86 338 103 327" fill="none" stroke="#55483b" stroke-width="6"/>
+    <path d="M0 439 C24 428 43 405 58 376 C69 355 86 338 103 327" fill="none" stroke="#8a7156" stroke-width="2"/>
+    <!-- Armature arrière -->
+    <path d="M109 116 C94 123 92 137 94 163 L96 355" fill="none" stroke="#594a3b" stroke-width="13"/>
+    <path d="M109 116 C94 123 92 137 94 163 L96 355" fill="none" stroke="#9b8060" stroke-width="5"/>
+    <path d="M270 116 C291 120 294 135 292 160 L289 354" fill="none" stroke="#574838" stroke-width="13"/>
+    <path d="M270 116 C291 120 294 135 292 160 L289 354" fill="none" stroke="#9a7e5d" stroke-width="5"/>
+    <!-- Poignées latérales -->
+    <path d="M105 99 L99 86 L116 85 L116 71 Q119 64 126 71 L131 91 L144 103" fill="none" stroke="#574838" stroke-width="8"/>
+    <path d="M270 99 L276 85 L287 85" fill="none" stroke="#574838" stroke-width="8"/>
+    <path d="M263 94 L263 68 Q266 59 272 66 L276 87" fill="none" stroke="#8b7051" stroke-width="6"/>
+    <!-- Traverse haute -->
+    <path d="M105 103 L272 103 L286 114 L100 114 Z" fill="#705b45" stroke="#4b4035" stroke-width="4"/>
+    <path d="M110 101 L268 101" stroke="#b08c62" stroke-width="3"/>
+    <!-- Vis et papillon supérieur -->
+    <path d="M187 43 L187 145" stroke="#4c4035" stroke-width="8"/>
+    <path d="M187 43 L187 143" stroke="#a28a70" stroke-width="3"/>
+    <path d="M184 47 C174 39 164 30 166 24 C168 18 178 23 184 29 C180 17 184 9 190 10 C198 11 199 22 195 30 C206 24 213 31 210 38 C208 44 198 49 192 51 Z" fill="#74604d" stroke="#4e4339" stroke-width="3"/>
+    <!-- Corps de la cuve, silhouette -->
+    <path d="M143 150 Q144 138 160 133 L168 124 L213 124 L221 134 Q264 143 269 164 L276 300 Q279 315 270 329 L270 462 Q269 483 249 487 L135 487 Q115 483 114 462 L114 329 Q98 315 100 298 L107 171 Q109 153 143 150 Z" fill="#9da1a0" stroke="#555b5a" stroke-width="4"/>
+    <!-- Haut bombé -->
+    <path d="M112 170 Q119 147 153 143 L166 135 L215 135 Q255 142 264 166 L269 291 Q266 303 251 308 L127 308 Q105 304 103 291 Z" fill="#aeb3b1"/>
+    <path d="M122 163 Q140 147 170 145 L214 145 Q244 148 257 167 L261 276 Q233 287 203 284 L115 280 Z" fill="#969d9c" opacity=".8"/>
+    <!-- Bandeau de jonction -->
+    <path d="M101 292 Q104 307 121 311 L253 313 Q269 309 276 295 L277 326 Q266 343 251 345 L124 343 Q105 339 99 322 Z" fill="#777e7c" stroke="#505756" stroke-width="3"/>
+    <path d="M105 304 Q139 315 185 314 Q236 316 271 304" fill="none" stroke="#c0c3c0" stroke-width="4"/>
+    <!-- Bas du réservoir -->
+    <path d="M115 342 Q150 351 190 349 Q239 352 270 341 L270 462 Q269 483 249 487 L135 487 Q115 483 114 462 Z" fill="#9da3a1"/>
+    <path d="M124 356 L124 464 Q126 478 142 480 L242 480 Q259 477 260 460 L260 355" fill="none" stroke="#858d8b" stroke-width="5"/>
+    <path d="M132 367 L132 461 M244 363 L244 460" stroke="#b8bcba" stroke-width="3" opacity=".8"/>
+    <!-- Ombres et marques simples -->
+    <path d="M111 185 Q108 240 110 281" fill="none" stroke="#747c7a" stroke-width="5"/>
+    <path d="M260 180 Q268 228 264 278" fill="none" stroke="#7c8381" stroke-width="5"/>
+    <path d="M119 374 Q147 381 169 377" fill="none" stroke="#858c8a" stroke-width="3"/>
+    <!-- Bouchon / raccord supérieur -->
+    <path d="M149 127 L149 94 L170 94 L172 128" fill="#b2b5b1" stroke="#55534b" stroke-width="4"/>
+    <path d="M153 98 L166 98 L166 126 L153 126 Z" fill="#d0d0c8"/>
+    <path d="M145 126 L178 126 L181 151 L148 151 Z" fill="#665849" stroke="#443a32" stroke-width="3"/>
+    <path d="M151 132 L173 132 L174 143 L152 143 Z" fill="#8b7964"/>
+    <!-- Petit raccord à droite -->
+    <path d="M268 326 L289 326 L297 332 L297 340 L286 342 L273 338" fill="#78634d" stroke="#514538" stroke-width="3"/>
+    <!-- Plaque ovale -->
+    <ellipse cx="158" cy="219" rx="24" ry="31" transform="rotate(17 158 219)" fill="#a77b43" stroke="#5d4935" stroke-width="2.5"/>
+    <ellipse cx="158" cy="219" rx="19" ry="26" transform="rotate(17 158 219)" fill="#bd955d" stroke="#e0bd82" stroke-width="1.5"/>
+    <path d="M143 207 Q158 201 174 207 M139 217 Q157 211 177 217 M141 229 Q158 224 175 229" fill="none" stroke="#5b4938" stroke-width="1.5"/>
+    <text x="158" y="214" text-anchor="middle" font-family="Georgia,serif" font-size="7" font-weight="bold" fill="#493c30">POMPE</text>
+    <text x="158" y="223" text-anchor="middle" font-family="Georgia,serif" font-size="7" font-weight="bold" fill="#493c30">ANCIENNE</text>
+    <text x="158" y="235" text-anchor="middle" font-family="Georgia,serif" font-size="4.5" fill="#493c30">CONSTRUCTION</text>
+    <!-- Petits détails de l'armature -->
+    <path d="M95 143 L108 143 M286 144 L299 144" stroke="#3f3932" stroke-width="5"/>
+    <path d="M96 349 L108 349 M280 350 L292 350" stroke="#80694f" stroke-width="4"/>
+  </g>
+</svg>

@@ -333,6 +333,41 @@ blockquote {
   padding: 1.5rem;
 }
 
+.acetylene-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  width: 100%;
+}
+
+.acetylene-image {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.acetylene-image img {
+  display: block;
+  width: 400px;
+  height: 533px;
+}
+
+.acetylene-details {
+  display: grid;
+  gap: 1rem;
+}
+
+.acetylene-details .content-card {
+  scroll-margin-top: 5rem;
+}
+
+.acetylene-details h2 {
+  margin-bottom: 0.75rem;
+}
+
+.acetylene-details > p {
+  margin-bottom: 0;
+}
+
 .form-card > p {
   color: var(--fg-muted);
 }
@@ -425,6 +460,7 @@ textarea {
   .hero {
     padding: 2.25rem 0 1.75rem;
   }
+
 }
 
 @media (prefers-reduced-motion: reduce) {

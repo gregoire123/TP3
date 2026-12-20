@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore the parts of an acetylene lamp with an interactive illustration.">
+    <title>Acetylene Lamp</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav aria-label="Main Navigation">
+        <ul class="navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="CV.html">CV</a></li>
+          <li><a href="present.html">Video Presentation</a></li>
+          <li><a href="audio.html">Audio Presentation</a></li>
+          <li><a href="video_iut.html">Video IUT</a></li>
+          <li><a href="acet.html" aria-current="page">Acetylene Lamp</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="page-container">
+      <section class="hero">
+        <p class="eyebrow">Underground Heritage</p>
+        <h1>Acetylene Lamp</h1>
+        <p class="lead">Click an area of the illustration to learn about that part of the lamp.</p>
+        <div class="acetylene-layout">
+          <div class="acetylene-image">
+            <img src="content/acet.svg" alt="SVG file of an acetylene lamp, used by many ktaphiles" width="400" height="533" usemap="#acetylene-lamp-map">
+            <map name="acetylene-lamp-map">
+              <area shape="circle" coords="168,233,32" href="#emblem" alt="Golden emblem" title="Golden emblem">
+              <area shape="rect" coords="105,130,295,355" href="#upper-reservoir" alt="Upper reservoir" title="Upper reservoir">
+              <area shape="rect" coords="118,365,285,522" href="#lower-reservoir" alt="Lower reservoir" title="Lower reservoir">
+            </map>
+          </div>
+          <div class="acetylene-details">
+            <article class="content-card" id="emblem">
+              <h2>The Golden Emblem</h2>
+              <p>This oval plate is the logo of the manufacturer of the lamp. The prettiest one are without doubt thoses made by the SNCF.</p>
+            </article>
+            <article class="content-card" id="upper-reservoir">
+              <h2>The Upper Reservoir</h2>
+              <p>It holds water. An adjuster lets a few drops fall into the lower compartment. When water meets calcium carbide, it produces acetylene gas, which is then fed to the burner.</p>
+            </article>
+            <article class="content-card" id="lower-reservoir">
+              <h2>The Lower Reservoir</h2>
+              <p>It contains calcium carbide. Water from the upper reservoir reacts with it to produce the acetylene that feeds the flame. After use, this compartment also holds the reaction residue.</p>
+            </article>
+            <p class="muted">Be careful with this kind of lamps, they can be dangerous if not handled or properly maintained.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>Le Gars Grégoire · Chaville, France</p>
+        <p><a href="mailto:glegars92@gmail.com">glegars92@gmail.com</a> · <a href="tel:+33615314359">06 15 31 43 59</a> · <a href="https://github.com/gregoire123">GitHub</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

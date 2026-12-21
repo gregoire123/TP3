@@ -10,6 +10,4 @@
 
 **/!\ Si vous regardez le site avant la date finale de rendu, il est possible que certains éléments soient manquants**
 
-**Reste à ajouter:**
-* Video présentation IUT
 
